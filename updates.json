@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-23T15:45:12.893Z",
+  "generatedAt": "2026-12-23T17:21:35.558Z",
   "entries": [
+    {
+      "id": "2026-12-23-v0.4.0-beta.43",
+      "version": "0.4.0-beta.43",
+      "date": "2026-12-23",
+      "platform": "desktop",
+      "title": "Inbox is now Sort, with at most 10 tasks per check-in and a Done button",
+      "body": "A check-in could list more than 40 tasks, many of them copies or planned on days already gone. Sort shows only the ones that need you now, and keeps the rest one tap away.\n\n**A shorter check-in**\n\n- **Inbox is now called Sort.** In the menu and on the day page. \"To decide\" is now \"Kara moved these\".\n- **At most 10 tasks at a time.** Tasks with three strikes come first, then the oldest planned day. The rest wait under \"more for a later check-in\".\n- **Copies are merged.** The same task shows once, with a \"drop the copy\" chip. The other copies go to Someday and are never deleted.\n- **Past days are grouped.** Tasks planned on a past day that Kara did not move sit together, with one \"All to Someday\" button.\n- **Waiting-fors are set apart.** Tasks already on your Waiting For list no longer mix with the ones to sort.\n\n**Quicker answers**\n\n- **Done ticks a task off.** Use it for something you already did. It is ticked off in Akiflow too.\n- **OK keeps Kara's plan.** The task stays where Kara planned it.\n- **OK to all works at every check-in.** It leaves out the tasks with three strikes, which need their own answer.\n\n**On the iPhone**\n\n- **One card at a time.** Swipe right to keep Kara's plan, left for Someday. Cards with three strikes need a tap instead."
+    },
     {
       "id": "2026-12-23-v0.4.0-beta.42",
       "version": "0.4.0-beta.42",
