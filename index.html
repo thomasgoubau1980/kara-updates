@@ -163,9 +163,9 @@
     <h1>Kara Updates</h1>
     <p class="lede">What shipped, newest first. Desktop apps offer each release themselves with a one-click "Update &amp; restart" dialog; iPhone and iPad builds arrive via TestFlight.</p>
     <div class="update-strip">
-      <span class="chip">latest: v0.4.0-beta.41</span>
+      <span class="chip">latest: v0.4.0-beta.42</span>
       <span class="chip chip-blue">iPhone &amp; iPad build 24</span>
-      <span>Released 22 December 2026 · desktop updates on next launch; iPad from TestFlight.</span>
+      <span>Released 23 December 2026 · desktop updates on next launch; iPad from TestFlight.</span>
     </div>
     <div class="filter" role="radiogroup" aria-label="Release type">
       <label><input type="radio" name="platform" value="all" checked><span>All</span></label>
@@ -173,6 +173,20 @@
       <label><input type="radio" name="platform" value="ios"><span>iPad &amp; iPhone</span></label>
     </div>
   </header>
+
+  <section data-platform="desktop">
+    <div class="sec-head"><span class="sec-num mono">V0.4.0-BETA.42 · 23 DEC</span></div>
+    <h2>Signing in to Google again now shows straight away, and past days show their meetings</h2>
+    <p class="sec-sub">A Google sign-in could work while Kara still said it had lost access. This release fixes that, and brings back the meetings on other days.</p>
+    <p><strong>Signing in again</strong></p>
+<p><strong>Meetings on other days</strong></p>
+<p>This release is for the Mac. The iPhone and iPad app gets it with the next TestFlight build.</p>
+    <div class="notes"><div class="note"><b>The warning goes when the sign-in works.</b><span>Kara checks your calendars right after you sign in, instead of at the next calendar copy.</span></div>
+<div class="note"><b>Your day page keeps its account.</b><span>Reconnecting an account no longer makes it the day page's account. Only "Use for the day page" does that.</span></div>
+<div class="note"><b>The right account opens.</b><span>Google opens on the account you are reconnecting. If you pick another one, Kara says so and changes nothing.</span></div>
+<div class="note"><b>Past days and tomorrow show their meetings again.</b><span>They were still looking for the old single Google sign-in, so they stayed empty without an error.</span></div>
+<div class="note"><b>Change the day page's account and past days follow.</b><span>They are read again from the account you picked.</span></div></div>
+  </section>
 
   <section data-platform="desktop">
     <div class="sec-head"><span class="sec-num mono">V0.4.0-BETA.41 · 22 DEC</span></div>
@@ -1224,7 +1238,7 @@
 <div class="note"><span>A sync guard stops the Waiting-For list from being overwritten by stale snapshots.</span></div>
 <div class="note"><span>Google Calendar on desktop moved to a proper PKCE loopback OAuth flow, with event fetch and the merged Today agenda.</span></div></div>
   </section>
-  <footer>generated from docs/updates in kara-desktop · 2026-12-22</footer>
+  <footer>generated from docs/updates in kara-desktop · 2026-12-23</footer>
 </div>
 <script>
 (function () {

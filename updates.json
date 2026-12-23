@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-22T07:52:17.509Z",
+  "generatedAt": "2026-12-23T15:45:12.893Z",
   "entries": [
+    {
+      "id": "2026-12-23-v0.4.0-beta.42",
+      "version": "0.4.0-beta.42",
+      "date": "2026-12-23",
+      "platform": "desktop",
+      "title": "Signing in to Google again now shows straight away, and past days show their meetings",
+      "body": "A Google sign-in could work while Kara still said it had lost access. This release fixes that, and brings back the meetings on other days.\n\n**Signing in again**\n\n- **The warning goes when the sign-in works.** Kara checks your calendars right after you sign in, instead of at the next calendar copy.\n- **Your day page keeps its account.** Reconnecting an account no longer makes it the day page's account. Only \"Use for the day page\" does that.\n- **The right account opens.** Google opens on the account you are reconnecting. If you pick another one, Kara says so and changes nothing.\n\n**Meetings on other days**\n\n- **Past days and tomorrow show their meetings again.** They were still looking for the old single Google sign-in, so they stayed empty without an error.\n- **Change the day page's account and past days follow.** They are read again from the account you picked.\n\nThis release is for the Mac. The iPhone and iPad app gets it with the next TestFlight build."
+    },
     {
       "id": "2026-12-22-v0.4.0-beta.41",
       "version": "0.4.0-beta.41",
