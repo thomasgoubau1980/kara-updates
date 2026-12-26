@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-26T10:58:25.637Z",
+  "generatedAt": "2026-12-26T20:50:01.703Z",
   "entries": [
+    {
+      "id": "2026-12-26-v0.4.0-beta.49",
+      "version": "0.4.0-beta.49",
+      "date": "2026-12-26",
+      "platform": "desktop",
+      "title": "Kara guides your morning and your evening",
+      "body": "Kara now takes you through two short sessions a day: plan the day in the morning, close it in the evening. This is a test version for a dry run.\n\n**On Today**\n\n- **One card, one next step.** Today shows the next session with its planned time and its deadline. Leave it halfway and continue later.\n- **What counts is the deadline.** The morning session counts when it is done before 9:30, the evening close when it is done before 9:30 the next working morning.\n- **Skipped the evening?** Then closing that day is the first step the next morning. After two skips in a row, Kara asks what is going wrong.\n\n**The morning session**\n\n- **Your inbox first**, the same one as in the Inbox, now with a short legend of what the buttons do.\n- **Then you write your three**, next to today's agenda and this week's goals. Type # to link a project, choose how long it takes, add a why, and press Plan it on a slot. The arrows show the other days, and Add a slot makes a new one.\n- **Then Kara challenges them**, with at most three objections, one at a time. You have the last word.\n\n**The evening close**\n\n- Mark each of your three as done or not done. What isn't done gets a slot, goes back to the week, or is dropped to Someday.\n\n**Your sales promises**\n\n- What you choose for yourself in the Sales cockpit shows up in the morning to plan and in the evening to check. What keeps slipping is Kara's first objection.\n\n**Good to know**\n\n- Nothing changes in Akiflow while you write. Your marks are saved when you press Next, your three when you confirm them.\n- The sessions run Monday to Friday. Kara can change the hours, steps and questions without a new version of the app."
+    },
     {
       "id": "2026-12-26-v0.4.0-beta.48",
       "version": "0.4.0-beta.48",
