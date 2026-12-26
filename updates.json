@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-24T09:36:03.301Z",
+  "generatedAt": "2026-12-26T10:28:33.458Z",
   "entries": [
+    {
+      "id": "2026-12-26-v0.4.0-beta.47",
+      "version": "0.4.0-beta.47",
+      "date": "2026-12-26",
+      "platform": "desktop",
+      "title": "Your agents' decisions are now in the Kara Inbox",
+      "body": "The Inbox now shows the questions your agents ask you, and the calendar lets you look ahead and add slots yourself. This version is for this week's dry run, so tell us what feels wrong.\n\n**Decisions**\n\n- **Agents' questions in one place.** At the top of New you see each open question from Decisions · Q7Leader, most urgent first: who asks, what they recommend and what happens if you say nothing.\n- **Answer in one tap.** Pick an option, answer in your own words, or skip. Kara writes your answer in the Decisions table and the agent picks it up from there.\n- **Danny's sales batches** show as one card that opens the right section of the Sales cockpit.\n\n**The calendar**\n\n- **Weekends are shown,** so your weekend slots are visible.\n- **Weeks ahead.** Use the arrows to move a week forward or back, and Today to come back.\n- **Add a slot yourself.** Drag across an empty part of a day, or use + Slot, then pick the kind (Sales, Focus, Admin or ASAP) and the length.\n\n**Waiting for**\n\n- **Ask Vicky to nudge** now asks Vicky to write the follow-up as a reply draft in your Superhuman, with all the context. She asks you in Decisions when it is ready. You send it yourself: Kara and Vicky never send email."
+    },
     {
       "id": "2026-12-24-v0.4.0-beta.46",
       "version": "0.4.0-beta.46",
