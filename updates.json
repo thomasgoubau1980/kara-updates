@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-26T20:50:01.703Z",
+  "generatedAt": "2026-12-26T21:44:58.337Z",
   "entries": [
+    {
+      "id": "2026-12-26-v0.4.0-beta.50",
+      "version": "0.4.0-beta.50",
+      "date": "2026-12-26",
+      "platform": "desktop",
+      "title": "Open in Sales cockpit works, and Sign out stays on one device",
+      "body": "Two small fixes. Update your Mac, iPad and iPhone together.\n\n**Decisions**\n\n- **Open in Sales cockpit** on Danny's card now opens the cockpit in your browser. Before, the button did nothing. The same goes for \"Open the draft or page\" when an agent links to a draft in Superhuman or Gmail. If Kara still can't open a link, it now says so.\n\n**Profile**\n\n- **Sign out** under Cloud sync now signs out only the device you press it on. Before, it signed out all your Macs, iPads and iPhones at once, and they stopped syncing without telling you."
+    },
     {
       "id": "2026-12-26-v0.4.0-beta.49",
       "version": "0.4.0-beta.49",
