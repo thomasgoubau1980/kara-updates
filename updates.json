@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-26T21:59:57.603Z",
+  "generatedAt": "2026-12-26T22:38:20.847Z",
   "entries": [
+    {
+      "id": "2026-12-26-v0.4.0-beta.52",
+      "version": "0.4.0-beta.52",
+      "date": "2026-12-26",
+      "platform": "desktop",
+      "title": "A home screen that shows what your day is for, and one inbox for everything",
+      "body": "Today is calmer, and it starts with what you want to reach this month. The Inbox now holds every message in one list. Update your Mac, iPad and iPhone together.\n\n**On top**\n\n- **Your month:** its mission in one line and your three objectives, each done or not done. They fold to one line during the day; tap to open them. Kara reads them from your private Notion page of the month and never changes that page.\n- **One thing next:** your session when it is time, otherwise your next task or meeting. **Move it** gives a session another time, today only.\n\n**Your day**\n\n- **Your three in bold,** with your meetings around them. Before the morning session Kara suggests three; you decide in the session.\n- **What it serves:** every task and question shows its objective. Tap it to choose another one.\n- **Habits:** the new habits you are building, as a tick for today or this week. No scores.\n- **Kara asks:** at most two questions you can answer here. In the evening, one offers a slot for what you didn't finish. Nothing moves until you tap Yes.\n\n**In the evening session**\n\n- **Can these go?** shows up to five tasks that serve no objective. **Let it go** moves one to Someday, **Keep it** leaves it, and Kara doesn't ask about it again.\n\nDetailed and Calendar are still there, above your day.\n\n**One Inbox for everything**\n\n- **One list:** your agents' asks, the tasks in your Akiflow inbox, what Kara moved and the people you are waiting for are now lines of the same list, most urgent first. The New and Waiting for tabs are gone.\n- **Three tabs:** Needs you, In progress and Closed. Waiting-fors that are not late yet sit in In progress; late ones come to Needs you as a nudge.\n- **Each line opens into its card,** with its own buttons: a slot, Later, Hand off, Drop and Done for a task; Received, Ask Vicky to nudge and +3 days for a waiting-for.\n- **Keys everywhere:** on a task or a waiting-for, 1 to 9 are its buttons in order, and E and H work too. The card shows which key does what.\n- **Cmd+K** lists every action by name with its key. **/** searches the inbox.\n- **Show calendar** sits beside the filter. Open in Sales cockpit stays for sales asks."
+    },
     {
       "id": "2026-12-26-v0.4.0-beta.51",
       "version": "0.4.0-beta.51",
