@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-26T23:08:13.263Z",
+  "generatedAt": "2026-12-27T14:27:44.521Z",
   "entries": [
+    {
+      "id": "2026-12-27-v0.4.0-beta.54",
+      "version": "0.4.0-beta.54",
+      "date": "2026-12-27",
+      "platform": "desktop",
+      "title": "Go through Waiting for in one run, with every detail on the card",
+      "body": "Working through your Inbox takes fewer clicks, and an opened line no longer leaves anything out.\n\n- **On to the next one:** in Waiting for, press Received, Ask Vicky to nudge, Snooze or Drop and the next line opens by itself. A double click or a key held down only answers one.\n- **Everything about a waiting-for:** the card shows who it is, when you asked, the notes it was filed with, its comments and a link to the call or mail it came from. Open in Todoist takes you to the task.\n- **The whole task:** an opened task shows its full title and description.\n- **The full story at once:** an agent's ask opens with its full message. Tab folds it away.\n- **See what agents are working on:** their lines under Waiting for now open too."
+    },
     {
       "id": "2026-12-27-v0.4.0-beta.53",
       "version": "0.4.0-beta.53",
